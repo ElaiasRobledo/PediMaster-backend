@@ -26,23 +26,5 @@ Este repositorio contiene un backend en .NET 8 y un frontend en React con Vite. 
    dotnet run --project WebApi/WebApi.csproj
    ```
 
-## Frontend (React + Vite)
-1. Navega a la carpeta del frontend:
-   ```bash
-   cd Front/part1
-   ```
-2. Instala las dependencias:
-   ```bash
-   npm install
-   ```
-3. Levanta el entorno de desarrollo:
-   ```bash
-   npm run dev
-   ```
-4. Genera el build de producción:
-   ```bash
-   npm run build
-   ```
-
 ## Notas sobre artefactos ignorados
 El archivo `.gitignore` excluye dependencias, carpetas de compilación y artefactos de Vite (`node_modules`, `dist`, `.vs`, `bin`, `obj`, `.vite`). Si necesitas limpiar tu copia local, puedes borrar estas carpetas y volver a ejecutar los comandos anteriores.
