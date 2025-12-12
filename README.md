@@ -1,4 +1,4 @@
-# PediMasterClon
+# PediMaster-Backend
 
 Este repositorio contiene un backend en .NET 8 y un frontend en React con Vite. Se eliminaron artefactos generados y se agregó un `.gitignore` para evitar que vuelvan a versionarse. Sigue estos pasos para preparar tu entorno desde cero.
 
@@ -6,7 +6,6 @@ Este repositorio contiene un backend en .NET 8 y un frontend en React con Vite. 
 
 ## Requisitos previos
 - [.NET SDK 8](https://dotnet.microsoft.com/download)
-- [Node.js 18+](https://nodejs.org/) y npm
 
 ## Backend (.NET)
 1. Navega a la carpeta del backend:
