@@ -1,4 +1,4 @@
-# PediMasterClon
+# PediMaster
 
 Este repositorio contiene un backend en .NET 8 y un frontend en React con Vite. Se eliminaron artefactos generados y se agregó un `.gitignore` para evitar que vuelvan a versionarse. Sigue estos pasos para preparar tu entorno desde cero.
 
